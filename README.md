@@ -1,23 +1,18 @@
 # Linux Unhatched Lab
 
-Technical documentation of Linux command-line fundamentals practiced through the NDG Linux Unhatched course (Cisco Networking Academy), covering navigation, permissions, file management, text filtering, networking, processes, package management, I/O redirection, and the `vi` text editor.
+Linux command-line fundamentals documented as complementary hands-on practice for **AWS re/Start (Escola da Nuvem)**, aligned with the **NDG Linux Unhatched (Cisco Networking Academy)** curriculum and selected **LPI Linux Essentials (010-160)** objectives.
 
-**Author:** Leonardo Garcia
+All exercises are executed and validated in a local Ubuntu virtual machine (`leo-garcia@kernel`) via VirtualBox, replacing the original browser sandbox to mirror realistic server administration workflows.
 
-## Documented implementations
+---
 
-| Module | Implementation | Applied skills |
-| :--- | :--- | :--- |
-| Module 01 | [CLI, paths, and directory listing](01-navigation-and-listing/README.md) | Command syntax, case sensitivity, combined options, `pwd`, `cd`, absolute and relative paths, shortcuts (`/`, `~`, `..`, `.`), and `ls -l` sorting (`-t`, `-S`, `-r`) |
+## Lab environment
 
-## Skills demonstrated
+- **Operating System:** Ubuntu (VirtualBox VM)
+- **Host / User:** `leo-garcia@kernel`
+- **Primary Focus:** CLI navigation, permissions, file management, text filtering, networking, processes, packages, redirection, `vi`, and practical Bash scripting.
 
-- Command-line navigation using absolute and relative paths in a Linux filesystem.
-- Application of standard command syntax (`command [options] [arguments]`), case sensitivity, and combined flags.
-- Directory traversal using filesystem shortcuts (`/`, `~`, `..`, `.`).
-- Detailed file inspection with `ls -l`, including file types, permissions layout, ownership, timestamps, and sizes.
-- Directory sorting by modification time (`-t`), file size (`-S`), and reverse order (`-r`) on `/var/log`.
-- Structured technical documentation and command evidence indexing.
+---
 
 ## Implementation roadmap
 
@@ -37,22 +32,48 @@ This roadmap covers the Linux fundamentals aligned with the NDG Linux Unhatched 
 
 **Status:** Done = completed and documented; Planned = future implementation.
 
+### Applied personal projects
+
+Beyond the guided course modules, these independent projects apply Linux fundamentals to realistic IT support, troubleshooting, and cloud-aligned operations scenarios. All projects marked as `Planned` will be added progressively under `projects/` once implemented and validated.
+
+<details>
+<summary>View personal projects roadmap</summary>
+
+| Project | Implementation | Technical skills | Status |
+| :--- | :--- | :--- | :--- |
+| Project 01 | Multi-user workspace & least-privilege setup | Users, groups, `chown`, `chmod`, shared directories, authorized vs. denied access validation | Planned |
+| Project 02 | Authentication & system log auditor | `grep`, basic regex, pipes, `tail`, `/var/log` parsing, summary report redirection (`>`, `>>`) | Planned |
+| Project 03 | Automated backup & system health CLI | Bash scripting, `tar`, disk/process checks (`ps -ef`), service reachability, timestamped logs, retention cleanup | Planned |
+
+</details>
+
+**Status:** Done = completed and documented; Planned = future implementation.
+
+---
+
 ## Repository organization
 
-Modules are organized sequentially. Each module contains its own documentation covering objectives, architecture or filesystem overview, environment configuration, implementation steps, evidence, results, and conclusions, alongside a separate evidence index and cropped terminal screenshots.
+Modules are organized sequentially. Each module contains its own documentation covering objectives, architecture or filesystem overview, environment configuration, implementation steps, evidence, results, and conclusions, alongside a `screenshots/` folder and an `Evidence-index.md` file.
+
+Independent hands-on projects live under `projects/`, separated from the guided course modules.
 
 ```text
 linux-unhatched-lab/
 ├── README.md
-└── 01-navigation-and-listing/
-    ├── README.md
-    ├── Evidence-index.md
-    └── screenshots/
+├── 01-navigation-and-listing/
+│   ├── README.md
+│   ├── Evidence-index.md
+│   └── screenshots/
+│       ├── 01-case-sensitivity-and-paths.png
+│       └── 02-long-listing-var-log.png
+└── projects/                        # Added as personal projects are completed
+    ├── 01-rbac-workspace/
+    ├── 02-log-audit-cli/
+    └── 03-backup-and-health-cli/
 ```
 
-## Context
+---
 
-The exercises documented in this repository follow the NDG Linux Unhatched curriculum (Cisco Networking Academy) as supplementary hands-on practice alongside the AWS re/Start program at Escola da Nuvem. Lab commands and screenshots are executed in an isolated Ubuntu VirtualBox VM (`leo-garcia@kernel`) reproducing the course environment, representing controlled training practice rather than production workloads.
+## License
 
-This repository will expand progressively as new modules are completed and validated. Only modules with published documentation and captured terminal evidence are linked in the documented implementations section.
-
+This repository is documented for educational and portfolio purposes.
