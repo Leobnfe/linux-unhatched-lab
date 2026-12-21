@@ -2,25 +2,22 @@
 
 Linux command-line fundamentals documented as complementary hands-on practice for **AWS re/Start (Escola da Nuvem)**, aligned with the **NDG Linux Unhatched (Cisco Networking Academy)** curriculum and selected **LPI Linux Essentials (010-160)** objectives.
 
-All exercises are executed and validated in a local Ubuntu virtual machine (`leo-garcia@kernel`) via VirtualBox, replacing the original browser sandbox to mirror realistic server administration workflows.
+All exercises are executed and validated in a local Ubuntu virtual machine (`leo-garcia@kernel` in Module 01; `lgarcia@kernel` in Module 02) via VirtualBox, replacing the original browser sandbox to mirror realistic server administration workflows.
 
----
-
-HEAD
-## Lab environment
+## Documented implementations
 
 | Module | Implementation | Applied skills |
 | :--- | :--- | :--- |
 | Module 01 | [CLI, paths, and directory listing](01-navigation-and-listing/README.md) | Command syntax, case sensitivity, combined options, `pwd`, `cd`, absolute and relative paths, shortcuts (`/`, `~`, `..`, `.`), and `ls -l` sorting (`-t`, `-S`, `-r`) |
 | Module 02 | [Permissions, ownership, and file management](02-permissions-and-crud/README.md) | `sudo`, symbolic and octal `chmod` (`u+x`, `400`), `chown`, `mkdir -p`, `touch`, `cp`, `mv`, `rm`, and `ls -R` |
-cca98de (docs: add module 02 (permissions, ownership and CRUD))
+
+## Lab environment
 
 - **Operating System:** Ubuntu (VirtualBox VM)
-- **Host / User:** `leo-garcia@kernel`
+- **Host / User:** `leo-garcia@kernel` (Module 01) / `lgarcia@kernel` (Module 02)
 - **Primary Focus:** CLI navigation, permissions, file management, text filtering, networking, processes, packages, redirection, `vi`, and practical Bash scripting.
 
-HEAD
----
+## Skills demonstrated
 
 - Command-line navigation using absolute and relative paths in a Linux filesystem.
 - Application of standard command syntax (`command [options] [arguments]`), case sensitivity, and combined flags.
@@ -31,7 +28,6 @@ HEAD
 - File permission management using symbolic (`u+x`) and octal (`400`) modes with `chmod`, including restricting private key permissions for SSH/EC2 usage.
 - File and directory CRUD operations using `mkdir -p`, `touch`, `cp`, `mv`, and permanent deletion with `rm`, verified recursively with `ls -R`.
 - Structured technical documentation and command evidence indexing.
-cca98de (docs: add module 02 (permissions, ownership and CRUD))
 
 ## Implementation roadmap
 
@@ -51,7 +47,7 @@ This roadmap covers the Linux fundamentals aligned with the NDG Linux Unhatched 
 
 **Status:** Done = completed and documented; Planned = future implementation.
 
-### Applied personal projects
+## Applied personal projects
 
 Beyond the guided course modules, these independent projects apply Linux fundamentals to realistic IT support, troubleshooting, and cloud-aligned operations scenarios. All projects marked as `Planned` will be added progressively under `projects/` once implemented and validated.
 
@@ -68,8 +64,6 @@ Beyond the guided course modules, these independent projects apply Linux fundame
 
 **Status:** Done = completed and documented; Planned = future implementation.
 
----
-
 ## Repository organization
 
 Modules are organized sequentially. Each module contains its own documentation covering objectives, architecture or filesystem overview, environment configuration, implementation steps, evidence, results, and conclusions, alongside a `screenshots/` folder and an `Evidence-index.md` file.
@@ -83,29 +77,25 @@ linux-unhatched-lab/
 │   ├── README.md
 │   ├── Evidence-index.md
 │   └── screenshots/
-HEAD
 │       ├── 01-case-sensitivity-and-paths.png
 │       └── 02-long-listing-var-log.png
-└── projects/                        # Added as personal projects are completed
+├── 02-permissions-and-crud/
+│   ├── README.md
+│   └── screenshots/
+│       ├── 01-permissions-chmod-chown.png
+│       └── 02-crud-files-and-directories.png
+└── projects/                           # Added as personal projects are completed
     ├── 01-rbac-workspace/
     ├── 02-log-audit-cli/
     └── 03-backup-and-health-cli/
-
-└── 02-permissions-and-crud/
-    ├── README.md
-    ├── Evidence-index.md
-    └── screenshots/
-cca98de (docs: add module 02 (permissions, ownership and CRUD))
 ```
 
----
+## Context
 
-HEAD
+The exercises documented in this repository follow the NDG Linux Unhatched curriculum (Cisco Networking Academy) as supplementary hands-on practice alongside the AWS re/Start program at Escola da Nuvem. Lab commands and screenshots are executed in an isolated Ubuntu VirtualBox VM (`leo-garcia@kernel` in Module 01; `lgarcia@kernel` in Module 02) reproducing the course environment, representing controlled training practice rather than production workloads.
+
+This repository will expand progressively as new modules are completed and validated. Only modules with published documentation and captured terminal evidence are linked in the documented implementations section.
+
 ## License
 
 This repository is documented for educational and portfolio purposes.
-
-The exercises documented in this repository follow the NDG Linux Unhatched curriculum (Cisco Networking Academy) as supplementary hands-on practice alongside the AWS re/Start program at Escola da Nuvem. Lab commands and screenshots are executed in an isolated Ubuntu VirtualBox VM (`lgarcia@kernel`) reproducing the course environment, representing controlled training practice rather than production workloads.
-
-This repository will expand progressively as new modules are completed and validated. Only modules with published documentation and captured terminal evidence are linked in the documented implementations section.
-cca98de (docs: add module 02 (permissions, ownership and CRUD))
