@@ -6,13 +6,32 @@ All exercises are executed and validated in a local Ubuntu virtual machine (`leo
 
 ---
 
+HEAD
 ## Lab environment
+
+| Module | Implementation | Applied skills |
+| :--- | :--- | :--- |
+| Module 01 | [CLI, paths, and directory listing](01-navigation-and-listing/README.md) | Command syntax, case sensitivity, combined options, `pwd`, `cd`, absolute and relative paths, shortcuts (`/`, `~`, `..`, `.`), and `ls -l` sorting (`-t`, `-S`, `-r`) |
+| Module 02 | [Permissions, ownership, and file management](02-permissions-and-crud/README.md) | `sudo`, symbolic and octal `chmod` (`u+x`, `400`), `chown`, `mkdir -p`, `touch`, `cp`, `mv`, `rm`, and `ls -R` |
+cca98de (docs: add module 02 (permissions, ownership and CRUD))
 
 - **Operating System:** Ubuntu (VirtualBox VM)
 - **Host / User:** `leo-garcia@kernel`
 - **Primary Focus:** CLI navigation, permissions, file management, text filtering, networking, processes, packages, redirection, `vi`, and practical Bash scripting.
 
+HEAD
 ---
+
+- Command-line navigation using absolute and relative paths in a Linux filesystem.
+- Application of standard command syntax (`command [options] [arguments]`), case sensitivity, and combined flags.
+- Directory traversal using filesystem shortcuts (`/`, `~`, `..`, `.`).
+- Detailed file inspection with `ls -l`, including file types, permissions layout, ownership, timestamps, and sizes.
+- Directory sorting by modification time (`-t`), file size (`-S`), and reverse order (`-r`) on `/var/log`.
+- Administrative command execution with `sudo` and ownership management (`chown`), verified before and after with `ls -l`.
+- File permission management using symbolic (`u+x`) and octal (`400`) modes with `chmod`, including restricting private key permissions for SSH/EC2 usage.
+- File and directory CRUD operations using `mkdir -p`, `touch`, `cp`, `mv`, and permanent deletion with `rm`, verified recursively with `ls -R`.
+- Structured technical documentation and command evidence indexing.
+cca98de (docs: add module 02 (permissions, ownership and CRUD))
 
 ## Implementation roadmap
 
@@ -24,7 +43,7 @@ This roadmap covers the Linux fundamentals aligned with the NDG Linux Unhatched 
 | Module | Implementation | Technical skills | Status |
 | :--- | :--- | :--- | :--- |
 | Module 01 | CLI, paths, and directory listing | Command syntax, `pwd`, `cd`, absolute/relative paths, shortcuts, `ls -l`, `-t`, `-S`, `-r` | Done |
-| Module 02 | Administrative access, permissions, and file management | `su`, `sudo`, symbolic `chmod`, `chown`, `cat`, `head`, `tail`, `cp`, `dd`, `mv`, `rm` | Planned |
+| Module 02 | Permissions, ownership, and file management | `sudo`, symbolic and octal `chmod`, `chown`, `mkdir -p`, `touch`, `cp`, `mv`, `rm`, `ls -R` | Done |
 | Module 03 | Text filtering, networking, processes, packages, and passwords | `grep`, basic regex, `shutdown`, `date`, `ifconfig`, `ping`, `ps -ef`, `apt-get`, `passwd` | Planned |
 | Module 04 | I/O redirection, `vi` editor, and shell scripting | `STDIN`/`STDOUT`/`STDERR`, `>`, `>>`, `echo`, `vi`/`vim` modes, `sys_check.sh` | Planned |
 
@@ -64,16 +83,29 @@ linux-unhatched-lab/
 │   ├── README.md
 │   ├── Evidence-index.md
 │   └── screenshots/
+HEAD
 │       ├── 01-case-sensitivity-and-paths.png
 │       └── 02-long-listing-var-log.png
 └── projects/                        # Added as personal projects are completed
     ├── 01-rbac-workspace/
     ├── 02-log-audit-cli/
     └── 03-backup-and-health-cli/
+
+└── 02-permissions-and-crud/
+    ├── README.md
+    ├── Evidence-index.md
+    └── screenshots/
+cca98de (docs: add module 02 (permissions, ownership and CRUD))
 ```
 
 ---
 
+HEAD
 ## License
 
 This repository is documented for educational and portfolio purposes.
+
+The exercises documented in this repository follow the NDG Linux Unhatched curriculum (Cisco Networking Academy) as supplementary hands-on practice alongside the AWS re/Start program at Escola da Nuvem. Lab commands and screenshots are executed in an isolated Ubuntu VirtualBox VM (`lgarcia@kernel`) reproducing the course environment, representing controlled training practice rather than production workloads.
+
+This repository will expand progressively as new modules are completed and validated. Only modules with published documentation and captured terminal evidence are linked in the documented implementations section.
+cca98de (docs: add module 02 (permissions, ownership and CRUD))
