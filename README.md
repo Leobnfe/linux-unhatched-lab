@@ -13,7 +13,7 @@ All exercises are executed and validated in a local Ubuntu virtual machine (`leo
 | Module 03 | [Text filtering, processes, networking, and packages](03-filters-network-and-processes/README.md) | `cat`, `head -n`, `tail -n`, `grep`, basic regex (`^`, `$`, `.*`, `[1-3]`), `ps -ef`, `ip -brief addr`, `ping -c`, and `apt-cache show` |
 | Module 04 | [I/O redirection, `vi` editor, and Bash scripting](04-redirection-vi-and-scripting/README.md) | `STDIN`/`STDOUT`/`STDERR`, `<`, `>`, `>>`, `2>`, `echo`, `wc -l`, `vi` modal editing, `chmod u+x`, `sys_check.sh`, `uptime -p`, `df -h /` |
 
-## Lab environment
+## Lab 
 
 - **Operating System:** Ubuntu (VirtualBox VM)
 - **Host / User:** `leo-garcia@kernel` (Module 01) / `lgarcia@kernel` (Modules 02–04)
