@@ -2,7 +2,7 @@
 
 Linux command-line fundamentals documented as complementary hands-on practice for **AWS re/Start (Escola da Nuvem)**, aligned with the **NDG Linux Unhatched (Cisco Networking Academy)** curriculum and selected **LPI Linux Essentials (010-160)** objectives.
 
-All exercises are executed and validated in a local Ubuntu virtual machine (`leo-garcia@kernel` in Module 01; `lgarcia@kernel` in Modules 02–04) via VirtualBox, replacing the original browser sandbox to mirror realistic server administration workflows.
+All exercises are executed and validated in a local Ubuntu virtual machine (`leo-garcia@kernel` in Module 01; `lgarcia@kernel` in Modules 02–04 and applied projects) via VirtualBox, replacing the original browser sandbox to mirror realistic server administration workflows.
 
 ## Documented implementations
 
@@ -13,11 +13,11 @@ All exercises are executed and validated in a local Ubuntu virtual machine (`leo
 | Module 03 | [Text filtering, processes, networking, and packages](03-filters-network-and-processes/README.md) | `cat`, `head -n`, `tail -n`, `grep`, basic regex (`^`, `$`, `.*`, `[1-3]`), `ps -ef`, `ip -brief addr`, `ping -c`, and `apt-cache show` |
 | Module 04 | [I/O redirection, `vi` editor, and Bash scripting](04-redirection-vi-and-scripting/README.md) | `STDIN`/`STDOUT`/`STDERR`, `<`, `>`, `>>`, `2>`, `echo`, `wc -l`, `vi` modal editing, `chmod u+x`, `sys_check.sh`, `uptime -p`, `df -h /` |
 
-## Lab 
+## Lab environment
 
 - **Operating System:** Ubuntu (VirtualBox VM)
-- **Host / User:** `leo-garcia@kernel` (Module 01) / `lgarcia@kernel` (Modules 02–04)
-- **Primary Focus:** CLI navigation, permissions, file management, text filtering, networking, processes, packages, redirection, `vi`, and practical Bash scripting.
+- **Host / User:** `leo-garcia@kernel` (Module 01) / `lgarcia@kernel` (Modules 02–04 and applied projects)
+- **Primary Focus:** CLI navigation, permissions, RBAC least-privilege workspaces, file management, text filtering, networking, processes, packages, redirection, `vi`, and practical Bash scripting.
 
 ## Skills demonstrated
 
@@ -27,7 +27,8 @@ All exercises are executed and validated in a local Ubuntu virtual machine (`leo
 - Detailed file inspection with `ls -l`, including file types, permissions layout, ownership, timestamps, and sizes.
 - Directory sorting by modification time (`-t`), file size (`-S`), and reverse order (`-r`) on `/var/log`.
 - Administrative command execution with `sudo` and ownership management (`chown`), verified before and after with `ls -l`.
-- File permission management using symbolic (`u+x`) and octal (`400`) modes with `chmod`, including restricting private key permissions for SSH/EC2 usage.
+- File permission management using symbolic (`u+x`) and octal (`400`, `640`, `2750`) modes with `chmod`, including restricting private key permissions for SSH/EC2 usage and applying `setgid` group inheritance.
+- Multi-user workspace administration using `groupadd`, `useradd -M -s /usr/sbin/nologin`, `getent group`, `id`, and cross-account access testing (`sudo -u`) to validate authorized vs. denied operations.
 - File and directory CRUD operations using `mkdir -p`, `touch`, `cp`, `mv`, and permanent deletion with `rm`, verified recursively with `ls -R`.
 - Log inspection and text filtering using `cat`, `head -n`, `tail -n`, and `grep` with basic regular expressions (`^`, `$`, `.*`, `[1-3]`).
 - Read-only process inspection (`ps -ef`), basic network diagnostics (`ip -brief addr`, `ping -c`), and package metadata lookup (`apt-cache show`) without elevated privileges.
@@ -62,7 +63,7 @@ Beyond the guided course modules, these independent projects apply Linux fundame
 
 | Project | Implementation | Technical skills | Status |
 | :--- | :--- | :--- | :--- |
-| Project 01 | Multi-user workspace & least-privilege setup | Users, groups, `chown`, `chmod`, shared directories, authorized vs. denied access validation | Planned |
+| Project 01 | [Multi-user workspace & least-privilege setup](projects/01-rbac-workspace/README.md) | Users, groups, `chown`, `chmod` (`2750` / `640`), shared directories, authorized vs. denied access validation | Done |
 | Project 02 | Authentication & system log auditor | `grep`, basic regex, pipes, `tail`, `/var/log` parsing, summary report redirection (`>`, `>>`) | Planned |
 | Project 03 | Automated backup & system health CLI | Bash scripting, `tar`, disk/process checks (`ps -ef`), service reachability, timestamped logs, retention cleanup | Planned |
 
@@ -101,17 +102,22 @@ linux-unhatched-lab/
 │       ├── 01-io-redirection-and-streams.png
 │       ├── 02-vi-edit-sys-check.png
 │       └── 03-sys-check-execution.png
-└── projects/                           # Added as personal projects are completed
+└── projects/
     ├── 01-rbac-workspace/
-    ├── 02-log-audit-cli/
-    └── 03-backup-and-health-cli/
+    │   ├── README.md
+    │   └── screenshots/
+    │       ├── 01-users-group-and-workspace.png
+    │       ├── 02-file-creation-and-permissions.png
+    │       └── 03-access-validation-matrix.png
+    ├── 02-log-audit-cli/               # Planned
+    └── 03-backup-and-health-cli/       # Planned
 ```
 
 ## Context
 
-The exercises documented in this repository follow the NDG Linux Unhatched curriculum (Cisco Networking Academy) as supplementary hands-on practice alongside the AWS re/Start program at Escola da Nuvem. Lab commands and screenshots are executed in an isolated Ubuntu VirtualBox VM (`leo-garcia@kernel` in Module 01; `lgarcia@kernel` in Modules 02–04) reproducing the course environment, representing controlled training practice rather than production workloads.
+The exercises documented in this repository follow the NDG Linux Unhatched curriculum (Cisco Networking Academy) as supplementary hands-on practice alongside the AWS re/Start program at Escola da Nuvem. Lab commands and screenshots are executed in an isolated Ubuntu VirtualBox VM (`leo-garcia@kernel` in Module 01; `lgarcia@kernel` in Modules 02–04 and applied projects) reproducing the course environment, representing controlled training practice rather than production workloads.
 
-This repository will expand progressively as new modules are completed and validated. Only modules with published documentation and captured terminal evidence are linked in the documented implementations section.
+This repository will expand progressively as new modules and projects are completed and validated. Only modules and projects with published documentation and captured terminal evidence are linked in the documented implementations and project roadmap sections.
 
 ## License
 
