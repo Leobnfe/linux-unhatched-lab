@@ -75,7 +75,7 @@ Beyond the guided course modules, these independent projects apply Linux fundame
 
 ## Repository organization
 
-Modules are organized sequentially. Each module contains its own documentation covering objectives, architecture or filesystem overview, environment configuration, implementation steps, evidence, results, and conclusions, alongside a `screenshots/` folder and an `Evidence-index.md` file.
+Modules are organized sequentially. Each module contains its own documentation covering objectives, architecture or filesystem overview, environment configuration, implementation steps, evidence, results, and conclusions, alongside a `screenshots/` folder (plus an `Evidence-index.md` file in Module 01).
 
 Independent hands-on projects live under `projects/`, separated from the guided course modules.
 
@@ -111,8 +111,25 @@ linux-unhatched-lab/
     │       ├── 01-users-group-and-workspace.png
     │       ├── 02-file-creation-and-permissions.png
     │       └── 03-access-validation-matrix.png
-    ├── 02-log-audit-cli/               # Planned
-    └── 03-backup-and-health-cli/       # Planned
+    ├── 02-log-audit-cli/
+    │   ├── README.md
+    │   ├── log_audit.sh
+    │   ├── sample_auth.log
+    │   └── screenshots/
+    │       ├── 01-workspace-and-sample-log.png
+    │       ├── 02-cli-usage-and-audit.png
+    │       ├── 03-audit-report-summary.png
+    │       └── 04-audit-report-journal-full.png
+    └── 03-backup-health-cli/
+        ├── README.md
+        ├── backup_health.sh
+        ├── sample_data/
+        │   ├── app.conf
+        │   └── notes.txt
+        └── screenshots/
+            ├── 01-workspace-and-help.png
+            ├── 02-backup-retention-and-verify.png
+            └── 03-health-check-and-log.png
 ```
 
 ## Context
