@@ -1,0 +1,2 @@
+Synthetic backup verification sample.
+No real user or production data included.
