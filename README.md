@@ -65,9 +65,10 @@ Beyond the guided course modules, these independent projects apply Linux fundame
 | :--- | :--- | :--- | :--- |
 | Project 01 | [Multi-user workspace & least-privilege setup](projects/01-rbac-workspace/README.md) | Users, groups, `chown`, `chmod` (`2750` / `640`), shared directories, authorized vs. denied access validation | Done |
 | Project 02 | [Read-only log audit & diagnostic snapshot CLI](projects/02-log-audit-cli/README.md) | Bash CLI, `grep`, `awk`, `sort`, `uniq -c`, `wc -l`, pipes, redirection (`>`), `journalctl --since`, `df -h`, `free -h`, `ss -lnt`, timestamped snapshots | Done |
-| Project 03 | Automated backup & system health CLI | Bash scripting, `tar`, disk/process checks (`ps -ef`), service reachability, timestamped logs, retention cleanup | Planned |
+| Project 03 | [Automated backup & system health CLI](projects/03-backup-health-cli/README.md) | Bash scripting, `tar`, `gzip`, `sha256sum`, `find -mtime`, `df -h`, `ps -ef`, `ss -lnt`, `systemctl is-active`, timestamped logs (`>>`), retention cleanup | Done |
 
 </details>
+
 
 
 **Status:** Done = completed and documented; Planned = future implementation.
