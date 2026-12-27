@@ -64,10 +64,11 @@ Beyond the guided course modules, these independent projects apply Linux fundame
 | Project | Implementation | Technical skills | Status |
 | :--- | :--- | :--- | :--- |
 | Project 01 | [Multi-user workspace & least-privilege setup](projects/01-rbac-workspace/README.md) | Users, groups, `chown`, `chmod` (`2750` / `640`), shared directories, authorized vs. denied access validation | Done |
-| Project 02 | Authentication & system log auditor | `grep`, basic regex, pipes, `tail`, `/var/log` parsing, summary report redirection (`>`, `>>`) | Planned |
+| Project 02 | [Read-only log audit & diagnostic snapshot CLI](projects/02-log-audit-cli/README.md) | Bash CLI, `grep`, `awk`, `sort`, `uniq -c`, `wc -l`, pipes, redirection (`>`), `journalctl --since`, `df -h`, `free -h`, `ss -lnt`, timestamped snapshots | Done |
 | Project 03 | Automated backup & system health CLI | Bash scripting, `tar`, disk/process checks (`ps -ef`), service reachability, timestamped logs, retention cleanup | Planned |
 
 </details>
+
 
 **Status:** Done = completed and documented; Planned = future implementation.
 
