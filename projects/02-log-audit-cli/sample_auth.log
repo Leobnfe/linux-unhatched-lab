@@ -1,0 +1,12 @@
+2026-12-26T21:10:02Z kernel-lab sshd[1011]: INFO Accepted publickey for deploy from 192.0.2.10 port 51200 ssh2
+2026-12-26T21:14:19Z kernel-lab sshd[1042]: FAILED Failed password for invalid user admin from 203.0.113.25 port 44120 ssh2
+2026-12-26T21:14:25Z kernel-lab sshd[1043]: FAILED Failed password for invalid user admin from 203.0.113.25 port 44121 ssh2
+2026-12-26T21:14:31Z kernel-lab sshd[1044]: FAILED Failed password for root from 203.0.113.25 port 44122 ssh2
+2026-12-26T21:18:04Z kernel-lab nginx[1120]: WARN Upstream response slow from 198.51.100.14 (/api/status)
+2026-12-26T21:20:47Z kernel-lab api[1205]: ERROR Database connection timeout after 5s
+2026-12-26T21:22:11Z kernel-lab sshd[1230]: FAILED Failed password for svc_backup from 198.51.100.14 port 50912 ssh2
+2026-12-26T21:25:00Z kernel-lab api[1205]: ERROR Failed to flush audit buffer to disk
+2026-12-26T21:27:33Z kernel-lab sshd[1288]: FAILED Failed password for root from 203.0.113.25 port 44150 ssh2
+2026-12-26T21:30:00Z kernel-lab systemd[1]: WARN Disk usage threshold warning on /var (simulated)
+2026-12-26T21:32:18Z kernel-lab sshd[1301]: FAILED Failed password for guest from 192.0.2.88 port 49801 ssh2
+2026-12-26T21:35:00Z kernel-lab api[1205]: INFO Health check recovered
